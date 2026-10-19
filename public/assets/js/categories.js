@@ -79,6 +79,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Function to display a batch of products
   function displayBatch(products, start, end, tableBody) {
+    products = [...products].sort(
+          (a, b) => Number(b.stocks) - Number(a.stocks),
+        );
     const batch = products.slice(start, end);
 
     // Helper function to generate stars from rating
