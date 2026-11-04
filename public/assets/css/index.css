@@ -684,7 +684,7 @@ button {
   text-decoration: none;
   color: var(--text-primary);
   transition: all 0.3s;
-  /* border: 2px solid var(--primary); */
+  border: 2px solid var(--primary);
   position: relative;
   overflow: hidden;
 }
