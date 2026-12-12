@@ -297,7 +297,7 @@ const christmasAnimations = {
   startAll() {
     if (!this.init()) return;
 
-    // if (!this.activeAnimations.snow) this.toggleSnow();
+    if (!this.activeAnimations.snow) this.toggleSnow();
     // if (!this.activeAnimations.ornaments) this.toggleOrnaments();
     // if (!this.activeAnimations.lights) this.toggleLights();
     // if (!this.activeAnimations.stars) this.toggleStars();
